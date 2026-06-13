@@ -1,3 +1,3 @@
 # PEM Methodologist Review (PEM-MR)
 
-Ultimate multi-persona audit of the Petabyte Evidence Manifold (PEM-DTA) and its TRI findings.
+Multi-persona methodologist review of the Petabyte Evidence Manifold (PEM-DTA) and its Temporal Robustness Index (TRI) findings.

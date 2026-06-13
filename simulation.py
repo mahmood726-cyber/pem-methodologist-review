@@ -27,7 +27,7 @@ def load_upstream_certification(path):
 
 
 def conduct_pem_mr(projects_root=PROJECTS_ROOT):
-    pem_data = load_upstream_certification(Path(projects_root) / PEM_CERTIFICATION_PATH.parent.name / PEM_CERTIFICATION_PATH.name)
+    pem_data = load_upstream_certification(Path(projects_root) / "petabyte-evidence-manifold" / "certification.json")
         
     personas = [
         PEMMethodologistPersona("Dr. Fisher", "Frequentist"),
